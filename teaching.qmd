@@ -7,7 +7,7 @@ title: "Teaching"
 
 **Democratic Erosion**
 Fall 2025 | Spring–Fall 2026\
-<a href="files/syllabuses/Democratic%20Erosion%20-%20Spring%202026.pdf" class="btn btn-outline-secondary btn-xs"><i class="bi bi-file-earmark-pdf"></i> Syllabus</a>
+<a href="files/syllabuses/Democratic%20Erosion%20-%20Fall%202026.pdf" class="btn btn-outline-secondary btn-xs"><i class="bi bi-file-earmark-pdf"></i> Syllabus</a>
 
 <hr>
 
