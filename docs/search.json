@@ -42,6 +42,13 @@
     "text": "I am an Assistant Professor in Political Science and International Relations at Tecnológico de Monterrey in Mexico. I received my Ph.D. from the University of Colorado Boulder.\nMy research examines public opinion on democratic backsliding, asking why people support or resist elected leaders who undermine democracy. My recent articles examine how backsliding leaders manipulate public opinion to garner support for their efforts to erode democracy, and what strategies pro-democracy actors can use to rebut their misleading rhetoric. Additional projects examine public opinion about migration and direct democracy in comparative perspective. My work combines survey experiments, text analysis, and multilevel modeling.\nMy research has been published in the Proceedings of the National Academy of Sciences, Comparative Political Studies, Political Behavior, Electoral Studies, and Research & Politics, among other journals.\n Email  Google Scholar  Twitter/X  LinkedIn"
   },
   {
+    "objectID": "hot-takes.html",
+    "href": "hot-takes.html",
+    "title": "Hot Takes",
+    "section": "",
+    "text": "Democratic Erosion, 1990 to 2025\n\n\n\n\n\nElections are the most common way democracies escape erosion.\n\n\n\n\n\nNov 27, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "cpri.html",
     "href": "cpri.html",
     "title": "CPRI Research Group",
@@ -138,6 +145,20 @@
     "title": "CV",
     "section": "",
     "text": "My full CV is available for download below.\nDownload CV (PDF)"
+  },
+  {
+    "objectID": "hot-takes/erosion-outcomes/index.html",
+    "href": "hot-takes/erosion-outcomes/index.html",
+    "title": "Democratic Erosion, 1990 to 2025",
+    "section": "",
+    "text": "Of the 24 erosion episodes that ended by 2025, 12 ended in democratic breakdown and 12 in recovery, usually when backsliders or their parties were voted out.\nVoters removed Trump in the United States (2020), Bolsonaro in Brazil (2022), Law and Justice in Poland (2023), Janša in Slovenia (2022), Jugnauth in Mauritius (2024), Granger in Guyana (2020), and Voronin’s Communists in Moldova (2009); in Guatemala (2023) and Senegal (2024), the term-limited leader’s party lost. More recently, Hungarian voters ousted Orbán after democracy had seemingly broken down.\nThe tables below list every episode by outcome and region. Click a table’s title to open it."
+  },
+  {
+    "objectID": "hot-takes/erosion-outcomes/index.html#coding",
+    "href": "hot-takes/erosion-outcomes/index.html#coding",
+    "title": "Democratic Erosion, 1990 to 2025",
+    "section": "Coding",
+    "text": "Coding\nEpisodes are cases of erosion by elected leaders where V-Dem’s Liberal Democracy Index fell below its pre-erosion peak, beyond the margin of error (following Haggard and Kaufman, 2021).\nBreakdown: the country falls below 0.5 on the Electoral Democracy Index, beyond the margin of error.\nRecovery: the Liberal Democracy Index returns to within the margin of error of its pre-erosion peak, or the eroder is removed from office before breakdown."
   },
   {
     "objectID": "power.html",

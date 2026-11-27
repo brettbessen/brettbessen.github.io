@@ -22,6 +22,8 @@ website:
         text: Home
       - href: research.qmd
         text: Research
+      - href: hot-takes.qmd
+        text: Hot Takes
       - href: teaching.qmd
         text: Teaching
       - href: cpri.qmd

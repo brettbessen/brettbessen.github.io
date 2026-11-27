@@ -1,0 +1,95 @@
+---
+title: "Democratic Erosion, 1990 to 2025"
+description: "Elections are the most common way democracies escape erosion."
+# author stays in the page metadata; the style block below hides it (and the
+# "Published" label) in the title block
+author: "Brett R. Bessen"
+date: 2026-11-27
+date-format: "MMMM D, YYYY"
+# Pass the generated HTML tables through untouched (Quarto 1.4 otherwise
+# re-parses them and drops colspans)
+html-table-processing: none
+---
+
+```{=html}
+<style>
+/* Title block: title, then the date, then the description as a subtitle */
+.quarto-title-meta-heading { display: none; }
+.quarto-title-meta > div:first-child { display: none; }
+#title-block-header { display: flex; flex-direction: column; }
+#title-block-header > * { order: 3; }
+#title-block-header > .quarto-title { order: 1; }
+#title-block-header > .quarto-title-meta { order: 2; margin-top: 0.1rem; }
+#title-block-header .quarto-title-meta .date { color: #6c757d; }
+#title-block-header .description {
+  margin: 0.9rem 0 0.6rem;
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-style: italic;
+  font-size: 1.35rem;
+  line-height: 1.35;
+  color: #343a40;
+}
+/* Reading measure: prose capped near 70 characters; figure and tables use the
+   full column, and the figure breaks out of it on wide screens */
+#quarto-document-content > p { max-width: 41rem; margin-bottom: 1.1rem; }
+#quarto-document-content > p:has(> img) { max-width: none; margin: 1.8rem 0 1.6rem; }
+#quarto-document-content > p > img { display: block; width: 100%; height: auto; }
+@media (min-width: 1100px) {
+  #quarto-document-content > p:has(> img) {
+    width: 1000px;
+    margin-left: calc((100% - 1000px) / 2);
+  }
+}
+/* Phones: the figure keeps a legible size and scrolls sideways */
+@media (max-width: 700px) {
+  #quarto-document-content > p:has(> img) { overflow-x: auto; scrollbar-width: thin; }
+  #quarto-document-content > p > img { width: 680px; max-width: none; }
+}
+/* Coding section (subheading + three short paragraphs) and pointer line */
+.ht-coding { max-width: 41rem; margin-top: 1.6rem; }
+.ht-coding h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.ht-coding p { font-size: 0.95rem; color: #343a40; margin-bottom: 0.6rem; }
+#quarto-document-content > p:has(+ details) { margin-top: 1.8rem; color: #495057; }
+/* Outcome words in the text, in the figure's label colors */
+.ht-c-breakdown { color: #B84A00; font-weight: 700; }
+.ht-c-recovery  { color: #007A5A; font-weight: 700; }
+</style>
+```
+
+Of the 24 erosion episodes that ended by 2025, 12 ended in democratic
+breakdown and 12 in recovery, usually when backsliders or their parties were
+voted out.
+
+Voters removed Trump in the United States (2020), Bolsonaro in Brazil (2022),
+Law and Justice in Poland (2023), Janša in Slovenia (2022), Jugnauth in
+Mauritius (2024), Granger in Guyana (2020), and Voronin's Communists in Moldova (2009); in Guatemala
+(2023) and Senegal (2024), the term-limited leader's party lost. More recently,
+Hungarian voters ousted Orbán after democracy had seemingly broken down.
+
+![](fig-ldi-episodes.png){fig-alt="Small multiples of the V-Dem Liberal Democracy Index for 28 countries, 1990–2025, with each erosion episode highlighted by outcome: breakdown, recovery, or ongoing."}
+
+::: {.ht-coding}
+## Coding
+
+Episodes are cases of erosion by elected leaders where V-Dem's
+Liberal Democracy Index fell below its pre-erosion peak, beyond the margin of
+error (following Haggard and Kaufman, 2021).
+
+[Breakdown:]{.ht-c-breakdown} the country falls below
+0.5 on the Electoral Democracy Index, beyond the margin of error.
+
+[Recovery:]{.ht-c-recovery} the
+Liberal Democracy Index returns to within the margin of error of its
+pre-erosion peak, or the eroder is removed from office before breakdown.
+:::
+
+The tables below list every episode by outcome and region. Click a table's
+title to open it.
+
+{{< include _tables.md >}}

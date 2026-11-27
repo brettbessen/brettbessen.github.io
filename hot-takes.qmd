@@ -1,0 +1,12 @@
+---
+title: "Hot Takes"
+description: "Short research notes and figures."
+listing:
+  contents: hot-takes
+  sort: "date desc"
+  type: default
+  categories: false
+  fields: [date, title, description]
+  sort-ui: false
+  filter-ui: false
+---
