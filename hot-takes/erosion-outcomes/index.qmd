@@ -9,6 +9,11 @@ date-format: "MMMM D, YYYY"
 # Pass the generated HTML tables through untouched (Quarto 1.4 otherwise
 # re-parses them and drops colspans)
 html-table-processing: none
+# Link-preview card: this post's own OG/Twitter tags and image (replaces the
+# site-wide meta.html for this page)
+include-in-header: _social.html
+resources:
+  - social-card.png
 ---
 
 ```{=html}
